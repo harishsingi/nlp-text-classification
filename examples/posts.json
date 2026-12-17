@@ -1,0 +1,50 @@
+[
+  {
+    "post_id": "p1",
+    "text": "My invoice was charged twice this month and the billing total is wrong",
+    "topic": "billing",
+    "sentiment": "negative"
+  },
+  {
+    "post_id": "p2",
+    "text": "The package arrived late again, delivery tracking never updated",
+    "topic": "delivery",
+    "sentiment": "negative"
+  },
+  {
+    "post_id": "p3",
+    "text": "I cannot log in, my account is locked and the password reset fails",
+    "topic": "account_access",
+    "sentiment": "negative"
+  },
+  {
+    "post_id": "p4",
+    "text": "Love the new dashboard, the product quality is excellent and easy to use",
+    "topic": "product_feedback",
+    "sentiment": "positive"
+  },
+  {
+    "post_id": "p5",
+    "text": "Please add an export feature, it would be great to download reports",
+    "topic": "feature_request",
+    "sentiment": "positive"
+  },
+  {
+    "post_id": "p6",
+    "text": "",
+    "topic": "billing",
+    "sentiment": "negative"
+  },
+  {
+    "post_id": "p7",
+    "text": "ok",
+    "topic": "delivery",
+    "sentiment": "neutral"
+  },
+  {
+    "post_id": "p1",
+    "text": "duplicate id row",
+    "topic": "billing",
+    "sentiment": "neutral"
+  }
+]
